@@ -21,7 +21,7 @@ filled missing values and standardized using StandardScaler
 K-mean cluster to group players with similar stats and PCA used to reduce the dimensionality of the dataset to 2d for visualization
 
 # Result
-The model identified multiple player groups based on statistical performances
+The model identified multiple player groups based on statistical performances and interative app with streamlit
 
 # Key findings
 Star players of the NBA clusters are more spread out

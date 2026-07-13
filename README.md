@@ -4,7 +4,7 @@
 This project analyzes NBA player stats to find players with similar statistical profiles. By using K-means clustering and Principal Component Analysis, players are grouped into archetypes like shooters, role players, forwards, big mens, and guards.
 
 # Objective
-The goal of this project is group players into a specific archetype
+The goal of this project is group players into a specific archetype and make a interactive app
 
 # Dataset
 nba_api python package, stats from the 2024-25 NBA season
